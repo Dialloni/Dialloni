@@ -61,6 +61,42 @@
 
 <div align="center">
 
+### 🤖 AI & Fellowship Certificates
+
+<a href="https://www.udacity.com/certificate/e/c1dbc99e-900d-11f1-af9f-776aae598ae3"><img src="https://img.shields.io/badge/Udacity-Future_AWS_Agent_Engineer_Nanodegree_(Oct_2026)-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/TRI_AI_DeepMind_Cohort10.pdf"><img src="https://img.shields.io/badge/TRI_AI_x_Google_DeepMind-AI_Research_Foundations_(2026)-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/DeepMind_Train_SLM_Badge.png"><img src="https://img.shields.io/badge/Google_DeepMind-Train_a_Small_Language_Model_(Advanced)-4285F4?style=for-the-badge&logo=google&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Anthropic_Claude_101.pdf"><img src="https://img.shields.io/badge/Anthropic-Claude_101-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Anthropic_AI_Fluency.pdf"><img src="https://img.shields.io/badge/Anthropic-AI_Fluency:_Framework_%26_Foundations-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Outskill_GenAI_Mastermind.pdf"><img src="https://img.shields.io/badge/Outskill-Generative_AI_Mastermind-84CC16?style=for-the-badge&logo=openai&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Break_Through_Tech_AI_Completion.pdf"><img src="https://img.shields.io/badge/Break_Through_Tech_AI-Program_Completion_(May_2026)-B31B1B?style=for-the-badge&logo=academia&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/RCR_Data_for_Social_Good.pdf"><img src="https://img.shields.io/badge/Research_Code_Respond-Data_for_Social_Good_(2026)-6D28D9?style=for-the-badge&logo=databricks&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/RCR_Best_Collaboration.pdf"><img src="https://img.shields.io/badge/RCR-Best_Collaboration_Award-6D28D9?style=for-the-badge&logo=handshake&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/NSF_AI_Mobile_Game_Dev_Bootcamp.png"><img src="https://img.shields.io/badge/NSF-AI_Mobile_Game_Dev_Bootcamp_(2026)-0F172A?style=for-the-badge&logo=unity&logoColor=white" /></a>
+<br>
+
+<a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Aspire_Leaders_2026.pdf"><img src="https://img.shields.io/badge/Aspire_Institute-Aspire_Leaders_Program_(2026)-0EA5E9?style=for-the-badge&logo=googlescholar&logoColor=white" /></a>
+
+<br><br>
+
 ### ✅ Completed Certifications
 
 <a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/FullStack.pdf">
