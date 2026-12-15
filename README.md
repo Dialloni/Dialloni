@@ -1,255 +1,62 @@
 
 
 <!-- Animated Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Abubakar%20Diallo&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=AI%2FML%20Fellow%20%7C%20Full-Stack%20Engineer%20%7C%20NYU%20CS&descSize=20&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=220&section=header&text=Abubakar%20Diallo&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Software%20Developer%20%7C%20GenAI%2C%20AI%20Agents%2C%20RAG%20%7C%20NYU%20CS&descSize=20&descAlignY=58" />
 
 <div align="center">
 
   <!-- Profile Picture -->
   <img src="https://github.com/Dialloni/Dialloni/blob/main/Profile.jpeg" width="175" style="border-radius:50%;border:4px solid #F97316;box-shadow:0 0 25px #F97316;" />
 
-  <!-- Animated Typing -->
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&width=900&height=110&lines=👋+Hi%2C+I'm+Abubakar+Diallo!;🤖+Break+Through+Tech+AI%2FML+Fellow+%40+Cornell+Tech;🌍+Building+AI+Tools+for+African+Language+Communities;🚀+Full-Stack+%7C+LLM+Engineering+%7C+Agentic+Apps" alt="Typing SVG" />
+  <h3>I build LLM applications: AI agents with tool calling and MCP, RAG pipelines, and full-stack prototypes.</h3>
 
-  <br>
-
-  <!-- Profile Badges -->
-  <a href="https://www.linkedin.com/in/dialloni/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Dialloni">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:dialoabo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" />
-  </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Dialloni&style=for-the-badge&color=F97316&label=PROFILE+VIEWS" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Dialloni?style=for-the-badge&color=F97316&logoColor=white&label=FOLLOWERS" alt="Followers" />
-
-  <br><br>
-
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,mongodb&perline=6" alt="Tech Stack" />
+  <a href="https://www.linkedin.com/in/dialloni/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dialoabo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Resume.pdf"><img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
+  <a href="https://gando-ai.up.railway.app"><img src="https://img.shields.io/badge/Live_App-Gando_AI-F97316?style=for-the-badge" alt="Gando AI live app" /></a>
 
 </div>
 
 ---
 
-<!-- Snake Contribution Animation -->
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+## About
+
+- CS student at **New York University** (B.A., May 2027), finishing a semester at NYU Tulsa
+- **AWS AI & ML Scholar** (one of 4,500 from 100,000+ applicants) and **Break Through Tech AI Fellow** at Cornell Tech
+- Building **Gando AI**, an app builder for people who think in African languages, starting with Pulaar in the ADLaM script
+- I ship fast with AI coding assistants, and I measure every change before I keep it
 
 ---
 
-## 🌟 About Me
+## Featured Projects
 
-<img align="right" alt="Coding GIF" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
-
-```javascript
-const abubakar = {
-  location:   "New York City, NY 🗽",
-  education:  "B.S. Computer Science @ NYU (Class of 2027)",
-  fellowship: "Break Through Tech AI/ML Fellow @ Cornell Tech",
-  passions:   [
-    "Building AI for African language communities 🌍",
-    "LLM engineering & agentic systems 🤖",
-    "Full-stack products with real-world impact 🚀"
-  ],
-  languages:  ["Pulaar (Fulani)", "Turkish", "English"],
-  funFact:    "Fulani oral storytelling informs my approach to UX 🎭",
-  openTo:     ["Research collabs", "Open source", "Hackathons"]
-};
-```
-
-### 🎯 Current Focus
-- 🤖 **Fellowship:** AI/ML @ Cornell Tech — selected from **1,500+ applicants**
-- 🌍 **Building:** [Gando AI](https://github.com/Dialloni) — describe web apps in African languages, get working code + native-language explanations
-- 📊 **Studying:** LLM internals, agentic pipelines, systems design
+| Project | What it does | Stack | Result |
+|:--|:--|:--|:--|
+| 🌍 **[Gando AI](https://github.com/Dialloni/ADLaM_Pulaar)** · [live](https://gando-ai.up.railway.app) | Describe a web app in an African language, get working code and an explanation in your language | React, TypeScript, Express, Firebase, Gemini, Claude | Live product; tested with ADLaM co-inventor Ibrahima Barry; 5,000+ Pulaar texts collected for a dataset |
+| 🤖 **[AI Agents on AWS](https://github.com/Dialloni/future-aws-agent-engineer)** | Four agents on Amazon Bedrock AgentCore, ending with a 5-agent customer service system | Strands Agents, Amazon Nova, MCP Gateway, Lambda, AgentCore Memory, Titan Embeddings | Capstone 120/120; support agent faithfulness 1.00 (LLM-as-a-judge) |
+| 🌾 **[Agricultural RAG](https://github.com/Dialloni/C10-team-donga)** | Ranks the 5 best documents for a farmer's question from a 695-document corpus | BGE embeddings, dense retrieval, Python | **4th place** on Kaggle, nDCG@5 0.928 vs 0.551 baseline; BM25 fusion and reranking measured as losses |
+| 🧠 **[Applied AI Engineering](https://github.com/Dialloni/CodePath-Applications-of-Al-Engineering)** | Multi-tool shopping agent, AI-text detection backend, grounded RAG assistant and more | Python, Groq (Llama 3.3), ChromaDB, Flask, Hugging Face | 8 projects from CodePath AI201, ranked by depth |
+| 📈 **[Estée Lauder AI Studio](https://github.com/Dialloni/EsteeLauderBTTAI)** | Tests whether surprise gifts raise customer spending (team of 5, simulated data) | Python, scikit-learn, MLRATE | Standard error cut 42%, so the test needs ~68% fewer customers |
 
 ---
 
-## 📊 GitHub Analytics
-
-
+## Tech Stack
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dialloni&bg_color=0D1117&color=F97316&line=F97316&point=FFFFFF&area=true&hide_border=true&radius=16" width="100%" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,express,flask,fastapi,firebase,postgresql,aws,docker,git&perline=13" />
 
-  <img src="https://streak-stats.demolab.com?user=Dialloni&theme=radical&hide_border=true&background=0D1117&stroke=F97316&ring=F97316&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F97316&sideLabels=F97316&dates=FFFFFF" />
+<br><br>
 
-</div>
+**GenAI:** LLMs · AI agents · tool/function calling · MCP · RAG · embeddings · vector search (ChromaDB, S3 Vectors) · prompt engineering · LangChain · Strands Agents · Amazon Bedrock AgentCore
 
----
-
-## 🛠️ Tech Arsenal
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,cpp,html,css,react,nodejs,express,flask&perline=10" />
-<img src="https://skillicons.dev/icons?i=bootstrap,mongodb,postgresql,firebase,git,docker,vscode,postman,figma,tensorflow&perline=10" />
-
-<br>
-
-**OpenAI API &nbsp;·&nbsp; Claude (Anthropic) API &nbsp;·&nbsp; Gemini API &nbsp;·&nbsp; Mistral AI &nbsp;·&nbsp; LangChain &nbsp;·&nbsp; RAG &nbsp;·&nbsp; Prompt Engineering**
+**Models:** Claude API · Gemini · Amazon Nova · Llama (Groq, Ollama) · Hugging Face
 
 </div>
 
-<details>
-<summary>📈 <b>Skill Proficiency Breakdown</b></summary>
-<br>
-
-**React & Frontend**
-![React](https://progress-bar.dev/75/?scale=100&title=React%20%2F%20Frontend&width=500&color=F97316&suffix=%20)
-
-**Python & AI/ML**
-![Python](https://progress-bar.dev/70/?scale=100&title=Python%20%2F%20ML&width=500&color=F97316&suffix=%20)
-
-**JavaScript / TypeScript**
-![JavaScript](https://progress-bar.dev/70/?scale=100&title=JS%20%2F%20TS&width=500&color=F97316&suffix=%20)
-
-**Backend Development (Node.js / Express)**
-![Backend](https://progress-bar.dev/65/?scale=100&title=Backend&width=500&color=F97316&suffix=%20)
-
-**Database Design (MongoDB / PostgreSQL)**
-![Database](https://progress-bar.dev/65/?scale=100&title=Databases&width=500&color=F97316&suffix=%20)
-
-**DevOps & Cloud**
-![DevOps](https://progress-bar.dev/45/?scale=100&title=DevOps%20%2F%20Cloud&width=500&color=F97316&suffix=%20)
-
-</details>
-
 ---
 
-## 🚀 Featured Projects
-
-<table align="center" width="100%">
-<tr>
-<td align="center" width="50%">
-
-### 🌍 Gando AI — ADLaM Pulaar
-African-language-first agentic web app builder. Describe an app in Fulani ADLaM, Swahili, Yoruba, or Hausa — get working HTML/CSS/JS + native-language explanation.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_2.5_API-4285F4?style=flat&logo=google&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/ADLaM_Pulaar)
-
-</td>
-<td align="center" width="50%">
-
-### 📊 Happiness Score Predictor
-ML pipeline predicting national happiness scores. Random Forest — **86.17% accuracy**, outperforming linear baseline by 12% via GridSearchCV.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/Happiness-Score-RandomForest-ML)
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 🤖 Estée Lauder AI Studio
-Industry ML research — MLRATE estimator to quantify randomized intervention impact. Delivered client-ready AI prototype with a 7-member cross-functional team.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/EsteeLauderBTTAI)
-
-</td>
-<td align="center" width="50%">
-
-### 🎵 Applied AI System — RAG Music Recommender
-RAG + agentic workflow music recommender with Claude/GPT explanations, content-based scoring engine, self-correcting recommendation agent, and fairness test suite.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/applied-ai-system-project)
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 💻 MERN Full-Stack Project
-Full-stack MERN application with JWT auth, RESTful APIs, course enrollment, and tutor-student matching. Mobile-optimized with real-time EmailJS integration.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/MERN_FullStack_Project)
-
-</td>
-<td align="center" width="50%">
-
-### 🔊 Spanish F5-TTS Pipeline
-Spanish TTS fine-tuning pipeline on F5-TTS — Mozilla Common Voice data prep, model training on F5-TTS v1 Base, and AWS EC2 deployment. Built during AI Lifecycle Workshop.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-
-[![View Repo](https://img.shields.io/badge/GitHub-View_Repo-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dialloni/spanish-F5-tts-pipelines)
-
-</td>
-</tr>
-</table>
-
-### 🔥 Project Deep Dives
-
-```yaml
-🌍 Gando AI  (Apr 2026):
-  tagline: "African-language-first agentic web app builder"
-  stack:   [React, TypeScript, Node.js/Express, Gemini 2.5 API, Firebase]
-  impact:
-    - Describe a web app in Fulani ADLaM, Swahili, Yoruba, or Hausa → get working HTML/CSS/JS
-    - Single-call Gemini 2.5 pipeline: auto-detect language → generate app → explain in native tongue
-    - Iterative chat-driven refinement with full version history + one-click revert
-    - Firebase Auth + Firestore; Vite + Express proxy to protect API keys
-
-📊 Country Happiness Score Predictor  (May–Jul 2025):
-  tagline: "ML pipeline for national happiness score prediction"
-  stack:   [Python, scikit-learn, pandas, matplotlib]
-  impact:
-    - Random Forest regression achieving 86.17% accuracy
-    - Outperformed linear baseline by 12% via GridSearchCV hyperparameter tuning
-    - GDP & health metrics identified as primary happiness drivers
-    - Break Through Tech industry project
-
-💻 SkillSpire LMS  (Dec 2024–Mar 2025):
-  tagline: "Full-stack learning management system"
-  stack:   [React, Node.js, Express.js, MongoDB, Bootstrap 5, JWT]
-  impact:
-    - JWT auth, RESTful APIs, course enrollment, tutor-student matching
-    - Real-time EmailJS integration, mobile-optimized UI
-
-🤖 Estée Lauder AI Studio Apprentice  (Sep–Dec 2025):
-  tagline: "Industry ML research project via Break Through Tech"
-  stack:   [Python, scikit-learn, pandas]
-  impact:
-    - MLRATE estimator to quantify randomized intervention impact
-    - Led EDA, feature engineering, and model evaluation in 7-member team
-    - Delivered client-ready AI prototype with stakeholder documentation
-```
-
----
-
-## 📜 Certifications & Education
+## Certifications & Education
 
 <div align="center">
 
@@ -303,90 +110,22 @@ Spanish TTS fine-tuning pipeline on F5-TTS — Mozilla Common Voice data prep, m
 
 <br><br>
 
-### 🔬 Active Programs
-
-<img src="https://img.shields.io/badge/Cornell_Tech-AI%2FML_Fellowship_(Break_Through_Tech)-B31B1B?style=for-the-badge&logo=academia&logoColor=white" />
-&nbsp;
-<img src="https://img.shields.io/badge/Frontend_Masters-API_Design_in_Node.js-FF4D3A?style=for-the-badge&logo=node.js&logoColor=white" />
-
-</div>
-
-<br>
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-**🎓 Formal Education**
-
 | Degree | Institution | Status |
 |:-------|:-----------|:------:|
-| B.S. Computer Science | New York University | 🟡 In Progress (2027) |
-| A.S. Computer Science | BMCC | ✅ Completed (2025) |
+| B.A. Computer Science | New York University | In progress (May 2027) |
+| A.S. Computer Science, Honors | BMCC, CUNY | Completed (2025) |
 
-</td>
-<td align="center" width="50%">
-
-**📄 Key Documents**
-
-- 📋 **[Resume PDF](https://github.com/Dialloni/Dialloni/blob/main/certificates/Resume.pdf)**
-- 🏆 **[Full-Stack Certificate](https://github.com/Dialloni/Dialloni/blob/main/certificates/FullStack.pdf)**
-- 🎨 **[IBM Design Thinking](https://github.com/Dialloni/Dialloni/blob/main/certificates/IBMDesign20250710-27-vsl553.pdf)**
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-## 🤝 Let's Connect & Collaborate
-
 <div align="center">
 
-<a href="https://www.linkedin.com/in/dialloni/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Dialloni">
-  <img src="https://img.shields.io/badge/GitHub-Follow-100000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:dialoabo@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=Dialloni&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=FFFFFF" height="165" />
 
 <br><br>
-
-```typescript
-const collaboration = {
-  research:   ["AI/ML applications", "LLM engineering", "African NLP"],
-  openSource: ["Tools for underrepresented language communities"],
-  hackathons: ["AI", "civic tech", "social impact"],
-  mentorship: ["Giving back to upcoming first-gen CS students"],
-  contact:    "dialoabo@gmail.com"
-};
-```
+Open to software developer roles in GenAI and AI agents. Reach me on <a href="https://www.linkedin.com/in/dialloni/">LinkedIn</a> or by <a href="mailto:dialoabo@gmail.com">email</a>.
 
 </div>
 
----
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev Quote" />
-</div>
-
----
-
-<!-- Footer Wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" />
-
-<div align="center">
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1200&color=F97316&center=true&vCenter=true&width=750&lines=Tech+is+my+tool+for+storytelling%2C+service%2C+and+social+change.;Building+tomorrow's+solutions%2C+one+line+of+code+at+a+time.;From+Fulani+oral+tradition+to+digital+narratives+for+all." alt="Quote" />
-
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Dialloni&style=flat-square&color=F97316" alt="Profile Views" />
-  <br><br>
-  <p>⭐ Star repos if you find them useful &nbsp;|&nbsp; Always open to collabs and conversations</p>
-
-</div>
