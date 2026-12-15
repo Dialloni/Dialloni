@@ -10,6 +10,9 @@
 
   <h3>I build LLM applications: AI agents with tool calling and MCP, RAG pipelines, and full-stack prototypes.</h3>
 
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F97316&center=true&vCenter=true&width=720&lines=Building+AI+agents+with+tool+calling+and+MCP;RAG+pipelines+that+are+measured%2C+not+guessed;Gando+AI%3A+app+building+in+African+languages;Open+to+GenAI+software+developer+roles" alt="Typing animation" />
+
+
   <a href="https://www.linkedin.com/in/dialloni/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:dialoabo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Dialloni/Dialloni/blob/main/certificates/Resume.pdf"><img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume" /></a>
@@ -25,6 +28,13 @@
 - **AWS AI & ML Scholar** (one of 4,500 from 100,000+ applicants) and **Break Through Tech AI Fellow** at Cornell Tech
 - Building **Gando AI**, an app builder for people who think in African languages, starting with Pulaar in the ADLaM script
 - I ship fast with AI coding assistants, and I measure every change before I keep it
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dialloni/Dialloni/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Dialloni/Dialloni/output/github-snake.svg" width="100%" />
+</picture>
 
 ---
 
